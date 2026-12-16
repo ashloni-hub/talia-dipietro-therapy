@@ -1,15 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-0DVDC207ZN"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-0DVDC207ZN');
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Contact Talia DiPietro Therapy | Larchmont, NY</title>
@@ -150,7 +141,8 @@
         <p>For online sessions, you need to be physically located in a state where I hold a license at the time of the appointment, which is a licensing rule.</p>
       </div>
       <div class="about-media reveal">
-        <iframe title="Map to 2 East Avenue, Suite 209, Larchmont, NY 10538" src="https://www.google.com/maps?q=2+East+Avenue,+Suite+209,+Larchmont,+NY+10538&output=embed" width="100%" height="360" style="border:0; border-radius: var(--radius-lg);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-consent"><p>The map loads from Google Maps once you accept cookies.</p><a href="https://www.google.com/maps?q=2+East+Avenue,+Suite+209,+Larchmont,+NY+10538" target="_blank" rel="noopener">Open in Google Maps</a></div>
+        <iframe title="Map to 2 East Avenue, Suite 209, Larchmont, NY 10538" data-consent-src="https://www.google.com/maps?q=2+East+Avenue,+Suite+209,+Larchmont,+NY+10538&output=embed" hidden width="100%" height="360" style="border:0; border-radius: var(--radius-lg);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </section>
@@ -233,11 +225,13 @@
   </div>
   <div class="wrap footer-bottom">
     <span>&copy; 2026 Talia DiPietro Therapy</span>
+    <span class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="#" data-cookie-settings>Cookie Settings</a></span>
     <span>Licensed in NY, NJ &amp; PA &middot; In person in Larchmont &amp; online &middot; Serving adults 18+.</span>
   </div>
 </footer>
 
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="consent.js" data-ga="G-0DVDC207ZN"></script>
 <script src="script.js"></script>
 <script>
   if (new URLSearchParams(location.search).get('error')) {
